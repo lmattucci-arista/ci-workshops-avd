@@ -6,7 +6,9 @@ aaa_root:
 banners:
   motd: 'You shall not pass. Unless you are authorized. Then you shall pass.
 
-    EOF'
+    EOF
+
+    '
 config_end: true
 daemon_terminattr:
   cvaddrs:
@@ -88,6 +90,15 @@ local_users:
   sha512_password: $6$arista$2GMOqEgIbfOQsduBpRfhsDvApoZ/C1tMRNru2k4nR8V6k2CpSskeCg5Bw5jpPPazXgcIz6l1C6dlYGAoffQOM.
   ssh_key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCyDQ/DWGJfD6FbhSNZEFCxdn62IBPjCpllJLSQhAYTQ1Dl6r+MLdmuYwt14J6TmrUDN5jTK744m/+YfC6Wf/9igUj5F2FnPcgVerOBsc7y0iHbvq2y4oIPlBk9v6lpWwhbOWNuYUo1fnCg4wpiFkSi4HqN5VmQChtkQ9LVlmpVBSaAWeqNG21rUB4EMvJMPNvTIyCXW4ig0FjcupgPxWVYTRexwKqRroJV2+S9qBors06Z4RvoIS7IGjRfXhm8kyDHCaiMMP0NafaWsshzid2n7OPzVfNgthNTHoAEHbRk2jliRXFjkd3sAYt/zoyb1ElACC4n4zqHL4dhRK0WnIk5
     arista@acel7-dual-dc-training-1-756388e3-eos
+logging:
+  vrfs:
+  - name: default
+    source_interface: Management0
+    hosts:
+    - name: 10.200.0.108
+      protocol: udp
+    - name: 10.200.1.108
+      protocol: udp
 loopback_interfaces:
 - name: Loopback0
   description: ROUTER_ID
